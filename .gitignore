@@ -1,0 +1,27 @@
+# Environment variables — never commit this!
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp voice files (if any leak)
+voice_*.mp3
+
+# IDE / Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Project files (not ready to push yet)
+user_profile.json
+project_status.md
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
